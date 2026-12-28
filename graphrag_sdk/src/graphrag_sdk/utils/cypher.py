@@ -23,7 +23,7 @@ def sanitize_cypher_label(label: str) -> str:
     """
     cleaned = label.strip().replace("`", "")
     if not cleaned:
-        raise ValueError(f"Invalid Cypher label: {label!r}")
+        raise ValueError(f"Invalid Cypher label (empty once cleaned): {label!r}")
     return cleaned
 
 
