@@ -164,8 +164,7 @@ jobs:
         with:
           auryn-version: 1.13.0
           comment: "false"   # on by default since v1.6.0; this job can't write to pull requests
-          telemetry: dashboard     # opt-in (beta): the selection's numbers, never source or names
-          telemetry-public: "true" # listed on https://tia-telemetry.falkordb.com
+          telemetry: "off"   # fork dry run: no telemetry
       - id: list
         # The selection reaches the test jobs as Auryn's pytest plugin
         # (auryn_select.py and its lists of ids, as an artifact): it keeps
